@@ -1,0 +1,20 @@
+@model Partial_05.Models.LivroViewModel
+
+<div class="card mb-3">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Titulo</h5>
+        <p class="card-text">
+            Autor: @Model.Autor <br/>
+            Ano: @Model.Titulo <br/>
+            Status: 
+            @if (@Model.Disponivel)
+            { 
+                <span class="text-success"> Disponível</span>
+            }
+            else
+            {
+                <span class="text-danger">Indisponível</span>
+            }
+        </p>
+    </div>
+</div>

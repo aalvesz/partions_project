@@ -1,0 +1,20 @@
+﻿@{
+    ViewData["Title"] = "Home - Bibliotec";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Bem-Vindo, a Bibliotec</h1>
+    <p>Explore nosso Catálogo</p>
+    
+    <div class="mt-3">
+        <a class="btn btn-primary" asp-controller="Livro" asp-action="Index">
+            Explorar Catálogo
+        </a>
+    </div>
+    
+    <div class="mt-3">
+        <a class="btn btn-primary" asp-controller="Livro" asp-action="Favoritos">
+            Meus Favoritos
+        </a>
+    </div>
+</div>
